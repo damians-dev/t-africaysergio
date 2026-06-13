@@ -1,0 +1,13 @@
+.gifts .cls-1 {
+  stroke-width: 11px;
+}
+
+.gifts .cls-1, .gifts .cls-2 {
+  fill: none;
+  stroke: #8c5f41;
+  stroke-miterlimit: 10;
+}
+
+.gifts .cls-2 {
+  stroke-width: 15px;
+}

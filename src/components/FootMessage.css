@@ -1,0 +1,16 @@
+.foot-msg .sec-main {
+  font-size: 1.3rem;
+}
+
+.foot-msg .sec-main span {
+  font-family: 'Alex Brush', cursive;
+  font-size: 3rem;
+  display: inline-block;
+}
+
+.foot-msg svg .cls-1 {
+  fill: none;
+  stroke: #8c5f41;
+  stroke-miterlimit: 10;
+  stroke-width: 14px;
+}

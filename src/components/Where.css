@@ -1,0 +1,15 @@
+.where .cls-2 {
+  fill: none;
+  stroke-linejoin: round;
+  stroke-width: 11px;
+  stroke: #8c5f41;
+}
+
+.where .sec-main img {
+  width: 100%;
+}
+
+.where .sec-main .place {
+  font-size: 2rem;
+  font-weight: 600;
+}
